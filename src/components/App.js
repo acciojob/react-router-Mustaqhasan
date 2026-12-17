@@ -8,8 +8,8 @@ import About from "./About";
 const App = () => {
   return (
     <div>
-      <Link to="/about">About</Link>
       <Link to={"/home"} >Home</Link>
+      <Link to={"/about"}>About</Link>
       <Routes>
         <Route path="/home" element={<Home/>}/>
         <Route path="/about" element={<About/>}/>
